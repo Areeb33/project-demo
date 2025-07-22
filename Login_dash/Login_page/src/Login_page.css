@@ -1,0 +1,106 @@
+@font-face {
+    font-family: 'poppins';
+    src: url(./assets/Poppins/Poppins-Light.ttf) ;
+    font-weight: 500;
+    font-style:normal;
+  }
+  .firstDiv{
+    display: flex;
+  }
+  .backgroundd {
+    display:block;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 50vw;
+    /* margin-top: 200px;
+    margin-left: 100px; */
+    padding: 5%;
+  }
+  .loginbox {
+    display: block ;
+    background-color: white;
+    padding: 40px;
+    border-radius: 8px;
+    width: 100%;
+    text-align:left;
+  }
+  .loginbox h2 {
+    margin-bottom: 20px;
+    color: #333;
+    font-size: 24px;
+  }
+  .mailin, .passin {
+    width: 404px;
+    height: 35.4px;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid grey;
+    border-radius: 10px;
+    font-size: 16px;
+  }
+  .mailin:focus, .passin:focus {
+    border-color: #3A5B22;
+    outline: none;
+  }
+  .loginbutt {
+    width: 404px;
+    height: 35.4px;
+    padding: 10px;
+    background-color:#3A5B22;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+  }
+  .loginbutt:hover {
+    background-color: #086233;
+  }
+  .para {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #f44336;
+  }
+  .dha {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #333;
+  }
+  .signupbutt:hover {
+    background-color: #218838;
+  }
+  .txt {
+    margin-top: 200px;
+    font-family: poppins;
+    font-size: 32px;
+  }
+  .txt2 {
+    font-size: 16px;
+    font-family: poppins;
+  }
+  .signInops {
+    display: block;
+    justify-content: center;
+    align-content: center;
+    margin: 10%;
+  }
+  .gbutt{
+    margin-right: 20px;
+    padding: 10px;
+    background-color: whitesmoke;
+    border-radius: 4px;
+    font-family: poppins;
+  }
+  .abutt{
+    margin-right: 30px;
+    padding: 10px;
+    background-color: whitesmoke;
+    border-radius: 4px;
+    font-family: poppins;
+  }
+  .email{
+    font-family: poppins;
+  }
+  .password{
+    font-family: poppins;
+  }

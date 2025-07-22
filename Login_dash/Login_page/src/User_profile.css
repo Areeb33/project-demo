@@ -1,0 +1,11 @@
+.profilePage{
+    display: block;
+    align-items: center;
+    justify-content: center;
+    justify-items: center;
+}
+.bigImage{
+    height: 400px;
+    width: 400px;
+    border-radius: 30px;
+}
